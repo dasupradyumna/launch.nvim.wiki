@@ -5,14 +5,31 @@ This section provides a concise list of all supported plugin configuration optio
 ```lua
 default_options = {
   confirm_choice = false,
+  task = {
+    display = 'float',
+    insert_mode_on_launch = false,
+  },
 }
 ```
 
 ## Full Documentation
 
-Listed below is the full set of supported configuration options with complete documentation of the behavior they control.
+Listed below is the full set of supported plugin configuration options with documentation on the corresponding behavior.
 
 - **confirm_choice**  
-    type: `boolean`, defaults to `false`  
-    When set to `true`, the plugin asks the user to confirm their choice after selecting the task or debug configuration to launch.  
+    type: `boolean`  
+    When set to `true`, the user is asked to confirm their choice after selecting the task or debug configuration to launch.  
     When `false`, task or debug configurations are launched immediately upon selection.
+
+- **task**  
+    type: `TaskOptions`  
+    Table of options that configure the task runner behavior.
+
+  - **TaskOptions.display**  
+      type: `'float' | 'tab' | 'vsplit' | 'hsplit'`  
+      Controls how the task instance is rendered : floating window, tabpage, vertical split or horizontal split.  
+      This setting can be overriden at the task configuration level.
+
+  - **TaskOptions.insert_mode_on_launch**  
+      type: `boolean`  
+      Controls whether to enter insert mode in the terminal buffer that runs the selected task.
