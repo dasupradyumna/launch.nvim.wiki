@@ -23,7 +23,7 @@ Listed below is the full set of supported task configuration options with docume
 - **args**  
     type: `string[]`, defaults to `[]`  
     List of command-line arguments fed to the executable or program specified by **command**.  
-    Each argument in this list will be concatenated together by a space character.
+    *Each argument in this list will be concatenated together by a space character.*
 
 - **cwd**  
     type: `string`, defaults to current working directory  
@@ -31,11 +31,13 @@ Listed below is the full set of supported task configuration options with docume
 
 - **display**  
     type: `'float' | 'tab' | 'vsplit' | 'hsplit'`, defaults to `'float'` or specified by `setup()`  
-    Controls how the task instance is rendered : floating window, tabpage, vertical split or horizontal split.
+    Controls how the task instance is rendered : floating window, tabpage, vertical split or horizontal split.  
+    *This setting overrides the one specified at the plugin setup level.*
 
 - **env**  
     type: `{ string: string | number }`, defaults to `{}`  
-    Dictionary of environment variables to be defined in the task environment before execution.
+    Dictionary of environment variables to be defined in the task environment before execution.  
+    *This dictionary extends / overrides the one specified at the plugin setup level.*
 
 - **shell**  
     type: `ShellOptions`, defaults to `{}`  
@@ -48,4 +50,4 @@ Listed below is the full set of supported task configuration options with docume
   - **ShellOptions.args**  
       type: `string[]`, defaults to `[]`  
       List of command-line arguments fed to the custom shell executable.  
-      Each argument in this list will be concatenated together by a space character.
+      *Each argument in this list will be concatenated together by a space character.*
