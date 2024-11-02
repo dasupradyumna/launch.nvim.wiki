@@ -6,8 +6,9 @@ This section provides a concise list of all supported plugin configuration optio
 default_options = {
   confirm_choice = false,
   task = {
-    display = 'float',
     insert_mode_on_launch = false,
+    display = 'float',
+    env = {},
   },
 }
 ```
@@ -25,11 +26,16 @@ Listed below is the full set of supported plugin configuration options with docu
     type: `TaskOptions`  
     Table of options that configure the task runner behavior.
 
-  - **TaskOptions.display**  
-      type: `'float' | 'tab' | 'vsplit' | 'hsplit'`  
-      Controls how the task instance is rendered : floating window, tabpage, vertical split or horizontal split.  
-      This setting can be overriden at the task configuration level.
-
   - **TaskOptions.insert_mode_on_launch**  
       type: `boolean`  
       Controls whether to enter insert mode in the terminal buffer that runs the selected task.
+
+  - **TaskOptions.display**  
+      type: `'float' | 'tab' | 'vsplit' | 'hsplit'`  
+      Controls how the task instance is rendered : floating window, tabpage, vertical split or horizontal split.  
+      *This setting can be overridden at the task configuration level.*
+
+  - **TaskOptions.env**  
+      type: `{ string: string | number }`  
+      Dictionary of environment variables to be defined in the task environment before execution.  
+      *This dictionary can be extended / overridden at the task configuration level.*
