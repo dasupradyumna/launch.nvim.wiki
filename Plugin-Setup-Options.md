@@ -1,4 +1,16 @@
-Listed below is the full set of supported configuration options for **launch.nvim**.
+## Supported Options
+
+This section provides a concise list of all supported plugin configuration options, along with their default settings.
+
+```lua
+default_options = {
+  confirm_choice = false,
+}
+```
+
+## Full Documentation
+
+Listed below is the full set of supported configuration options with complete documentation of the behavior they control.
 
 - **confirm_choice**  
     type: `boolean`, defaults to `false`  
