@@ -8,4 +8,5 @@ Here, you will find detailed documentation about plugin features such as support
 
 ### Contents
 
-- [Plugin Setup Options](https://github.com/dasupradyumna/launch.nvim/wiki/Plugin-Setup-Options)
+- [Plugin Setup Options](https://github.com/dasupradyumna/launch.nvim/wiki/Plugin-Setup-Options) - documents all options that configure the overall plugin setup
+- [Task Configuration](https://github.com/dasupradyumna/launch.nvim/wiki/Task-Configuration) - documents all options that configure the launching of a task
