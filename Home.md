@@ -1,4 +1,4 @@
-# Welcome
+## Welcome
 
 Hello users, and welcome to the **launch.nvim** wiki!
 
@@ -6,7 +6,7 @@ Here, you will find detailed documentation about plugin features such as support
 
 **IMPORTANT: THIS WIKI IS PLANNED TO DOCUMENT THE UPCOMING V1.0 RELEASE, AND NOT THE EXISTING VERSION ON MAIN BRANCH**
 
-### Contents
+## Contents
 
 - [Plugin Setup Options](https://github.com/dasupradyumna/launch.nvim/wiki/Plugin-Setup-Options) - documents all options that configure the overall plugin setup
 - [Task Configuration](https://github.com/dasupradyumna/launch.nvim/wiki/Task-Configuration) - documents all options that configure the launching of a task
