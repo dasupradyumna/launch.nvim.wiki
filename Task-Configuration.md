@@ -30,7 +30,7 @@ Listed below is the full set of supported task configuration options with docume
     The path (absolute or relative) to the custom directory inside which this task will be executed.
 
 - **display**  
-    type: `'float' | 'tab' | 'vsplit' | 'hsplit'`, defaults to `'float'` or specified by `setup()`  
+    type: `'float' | 'tabpage' | 'vsplit' | 'hsplit'`, defaults to `'float'` or specified by `setup()`  
     Controls how the task instance is rendered : floating window, tabpage, vertical split or horizontal split.  
     *This setting overrides the one specified at the plugin setup level.*
 
