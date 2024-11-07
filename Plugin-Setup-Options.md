@@ -31,7 +31,7 @@ Listed below is the full set of supported plugin configuration options with docu
       Controls whether to enter insert mode in the terminal buffer that runs the selected task.
 
   - **TaskOptions.display**  
-      type: `'float' | 'tab' | 'vsplit' | 'hsplit'`  
+      type: `'float' | 'tabpage' | 'vsplit' | 'hsplit'`  
       Controls how the task instance is rendered : floating window, tabpage, vertical split or horizontal split.  
       *This setting can be overridden at the task configuration level.*
 
